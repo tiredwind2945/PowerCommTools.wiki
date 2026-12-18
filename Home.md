@@ -1,6 +1,6 @@
 # PowerCommTools User Guide
 
-**English** · [简体中文](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-zh-CN) · [Project home](https://github.com/tiredwind2945/PowerCommTools/blob/main/README.md)
+**English** · [简体中文](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-zh-CN) · [日本語](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-ja) · [한국어](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-ko) · [Français](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-fr) · [Project home](https://github.com/tiredwind2945/PowerCommTools/blob/main/README.md)
 
 Choose a tool for the job, verify the expected outcome with samples or a local simulator, then move to an authorized test environment.
 

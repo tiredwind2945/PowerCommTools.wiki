@@ -1,6 +1,6 @@
 # PowerCommTools 使用指南
 
-[English](https://github.com/tiredwind2945/PowerCommTools/wiki/Home) · **简体中文** · [返回项目首页](https://github.com/tiredwind2945/PowerCommTools/blob/main/README.zh-CN.md)
+[English](https://github.com/tiredwind2945/PowerCommTools/wiki/Home) · **简体中文** · [日本語](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-ja) · [한국어](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-ko) · [Français](https://github.com/tiredwind2945/PowerCommTools/wiki/Home-fr) · [返回项目首页](https://github.com/tiredwind2945/PowerCommTools/blob/main/README.zh-CN.md)
 
 按现场任务选择工具，先用样例和本机模拟器核对预期结果，再接入经过授权的测试环境。
 
